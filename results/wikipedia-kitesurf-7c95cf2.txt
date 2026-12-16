@@ -1,0 +1,4 @@
+Mont_Blanc: 23 load.php requests; store: 101 modules, 101 contain [native code], 0 hits, 0 failed
+  first stored module: "mw.loader.impl(function () { [native code] });"
+Hedgehog: 269 load.php requests; store: 74 modules, 74 contain [native code], 83 hits, 83 failed
+  first stored module: "mw.loader.impl(function () { [native code] });"

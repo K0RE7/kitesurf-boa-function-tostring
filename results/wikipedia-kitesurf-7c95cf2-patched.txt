@@ -1,0 +1,4 @@
+Mont_Blanc: 23 load.php requests; store: 97 modules, 0 contain [native code], 0 hits, 0 failed
+  first stored module: "mw.loader.impl(function(){return[\"mediawiki.base@1eswm\",{\"ma"
+Hedgehog: 18 load.php requests; store: 98 modules, 0 contain [native code], 86 hits, 0 failed
+  first stored module: "mw.loader.impl(function(){return[\"mediawiki.base@1eswm\",{\"ma"

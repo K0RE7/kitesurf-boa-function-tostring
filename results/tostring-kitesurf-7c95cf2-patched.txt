@@ -1,0 +1,5 @@
+page script      "function () { return 1; }"
+eval             "function () { return 2; }"
+new Function     "function(){return 3}"
+method           "m() { return 4; }"
+inserted script  "function () { return 5; }"

@@ -1,0 +1,5 @@
+page script      "function () { return 1; }"
+eval             "function () { [native code] }"
+new Function     "function () { [native code] }"
+method           "function(){return c(u,l,Array.prototype.slice.call(arguments),this)}"
+inserted script  "function () { [native code] }"

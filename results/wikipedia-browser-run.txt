@@ -1,0 +1,4 @@
+Mont_Blanc: 23 load.php requests; store: 101 modules, 101 contain [native code], 0 hits, 0 failed
+  first stored module: "mw.loader.impl(function () { [native code] });"
+Hedgehog: page.waitForTimeout: Page crashed after 158 load.php requests
+  Kitesurf: page exceeded its memory limit and was terminated.
